@@ -1,7 +1,7 @@
 from collections import Counter
 import math
 
-with open('input', 'r') as f:
+with open('input.txt', 'r') as f:
   nums = [int(x) for x in f.readlines()]
   counts = Counter(nums)
   most_common = counts.most_common()
