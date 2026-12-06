@@ -40,7 +40,7 @@ def test_part2():
   for test_id, expected_count in expected.items():
     print(f"test {test_id}...", end="")
     curr_grid = grids[test_id]
-    actual_count = counter.count_squares(curr_grid)
+    actual_count = counter.count_squares_rotated(curr_grid)
     assert actual_count == expected_count, f"test {test_id} {expected_count=} {actual_count=}"
     print(f"pass")
 
